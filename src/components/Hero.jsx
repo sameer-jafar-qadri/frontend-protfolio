@@ -53,10 +53,10 @@ export default function Hero() {
                         className="animate-fade-in-up"
                         style={{
                             fontFamily: "Space Mono, monospace",
-                            fontSize: "clamp(36px, 8vw, 72px)",
+                            fontSize: "clamp(52px, 8vw, 120px)",
                             fontWeight: 700,
                             lineHeight: 1,
-                            letterSpacing: "-0.03em",
+                            letterSpacing: "-0.02em",
                             opacity: 0,
                             animationFillMode: "forwards",
                             animationDelay: "0.1s",
@@ -122,9 +122,9 @@ export default function Hero() {
     relative z-10
     mt-16
     flex flex-row gap-12
-    animate-fade-in-up delay-500
+    animate-fade-in-up delay-500 right-1
 
-    lg:absolute lg:top-1 lg:right-0
+    lg:absolute lg:top-1 lg:right-2
     lg:flex-col lg:items-end lg:gap-16
 "
                 style={{ opacity: 0, animationFillMode: "forwards" }}
